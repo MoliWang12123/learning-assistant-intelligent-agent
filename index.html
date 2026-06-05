@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>财经学习智能体</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="seal">财</div>
+        <div>
+          <h1>财经学习智能体</h1>
+          <p>智学财经赛道 · 课程演示版</p>
+        </div>
+      </div>
+
+      <section class="nav-card">
+        <span class="card-title">功能入口</span>
+        <button class="mode-btn active" data-mode="concept"><b>概念精讲</b><small>经济学/会计/金融名词拆解</small></button>
+        <button class="mode-btn" data-mode="plan"><b>备考规划</b><small>按考试方向生成周计划</small></button>
+        <button class="mode-btn" data-mode="paper"><b>论文设计</b><small>选题、关键词、框架与模型</small></button>
+      </section>
+
+      <section class="nav-card compact">
+        <span class="card-title">分析深度</span>
+        <div class="depth-grid">
+          <button class="depth active" data-depth="standard">标准</button>
+          <button class="depth" data-depth="exam">应试</button>
+          <button class="depth" data-depth="research">研究</button>
+        </div>
+      </section>
+
+      <section class="nav-card compact">
+        <span class="card-title">快速演示</span>
+        <button class="sample" data-text="GDP与名义GDP、实际GDP有什么区别？请结合通货膨胀解释。">GDP深度讲解</button>
+        <button class="sample" data-text="我准备证券从业考试，基础一般，给我6周学习路径，每周要有任务和检验方式。">证券从业6周计划</button>
+        <button class="sample" data-text="财经毕业论文想写数字普惠金融对中小企业融资约束的影响，请给出选题、关键词、变量设计、模型和论文大纲。">论文设计示范</button>
+      </section>
+
+      <section class="nav-card metrics">
+        <span class="card-title">项目状态</span>
+        <div class="metric"><strong>3</strong><span>限定功能</span></div>
+        <div class="metric"><strong>24+</strong><span>财经知识节点</span></div>
+        <div class="metric"><strong>本地运行</strong><span>双击即可演示</span></div>
+      </section>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="kicker">Finance Learning Studio</p>
+          <h2>面向财经课程学习、考试备考与论文前期设计的深度交互工具</h2>
+          <p class="subhead">输入一个概念、考试方向或论文主题，系统会自动识别任务类型，并以“定义、逻辑、案例、易错点、输出清单”的方式组织回复。</p>
+        </div>
+        <div class="score-card">
+          <span>当前模式</span>
+          <strong id="modeName">概念精讲</strong>
+        </div>
+      </header>
+
+      <section class="chat-shell">
+        <div id="chat" class="chat"></div>
+        <div class="input-box">
+          <textarea id="userInput" rows="3" placeholder="例如：权责发生制和收付实现制怎么区分？"></textarea>
+          <button id="sendBtn">生成</button>
+        </div>
+        <div class="chips">
+          <button data-text="边际效用递减为什么会影响消费者选择？">边际效用</button>
+          <button data-text="权责发生制和收付实现制有什么区别？请举会计分录思路。">权责发生制</button>
+          <button data-text="微观经济学期末还有3周，帮我做一个复习计划。">微观期末</button>
+          <button data-text="绿色金融论文可以怎么选题？给出关键词和大纲。">绿色金融论文</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
